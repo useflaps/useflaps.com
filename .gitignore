@@ -2,17 +2,15 @@
 .AppleDouble
 .LSOverride
 ._*
+.Spotlight-V100
+.Trashes
 
-.vscode/
-.idea/
-*.swp
-*.swo
-
-.env
-.env.*
-!.env.example
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
 
 node_modules/
-dist/
-build/
-.cache/
+npm-debug.log*
